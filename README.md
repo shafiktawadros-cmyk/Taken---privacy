@@ -2,15 +2,12 @@ Privacy Policy
 
 Taken is built to be quiet, simple, and private.
 
-The only personal information you may enter is a name, which is used only inside the app to personalize your experience. This name is stored only on your device.
+Taken does not collect, store, or share any personal data.
 
-Everything you mark in Taken stays on your device.
-We do not upload your data.
-We cannot see what you take or when you take it.
+All data is stored locally on your device. Nothing is sent to any server. No accounts are created. No analytics or tracking tools are used. No advertising networks are integrated.
 
-The app may use basic, anonymous analytics to understand things like crashes or general usage. This data cannot be linked to you and is only used to improve the app.
+If you enable notifications, they are handled entirely on your device and are only used to gently remind you to your schedule.
 
-We do not sell data.
-We do not share personal information.
+We do not have access to any of your data.
 
-Deleting the app deletes your data.
+Taken is private by design.
